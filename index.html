@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Kather Basha portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for a senior product and UI/UX designer specialising in healthcare and SaaS. Visitors browse three in-depth case studies with process image galleries and a lightbox, a filterable grid of twelve projects with real cover images linking to Behance, work history, an AI skill set, a built-in resume viewer with PDF download, skills, an AI-assisted workflow and contact details. Deep indigo and warm cream bands with a coral accent. Also known as a designer portfolio, personal site or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--deep:#211c45;--deep2:#2d2760;--bg:light-dark(#faf6ef,#141128);--card:light-dark(#ffffff,#1f1b3a);--ink:light-dark(#1b1830,#f1edf9);--mute:light-dark(#555069,#b9b3cf);--line:light-dark(#e7dfd1,#363059);--soft:light-dark(#f2ecff,#2a2450);--acc:#ff6a3d;--acc-ink:light-dark(#b93a14,#ff8f6b);--on-deep:#d8d3ef}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;line-height:1.08;margin:0;font-weight:700;letter-spacing:-.015em}
+h2{font-size:clamp(30px,4vw,46px);margin-bottom:14px}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 36px;font-size:17.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 16px/1 Inter,sans-serif}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:16px;top:-80px;z-index:50;background:var(--acc);color:#1b1830;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #3ddc8466}70%{box-shadow:0 0 0 10px #3ddc8400}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--acc);transform-origin:0 50%;transform:scaleX(0);z-index:30}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="bar" aria-hidden="true"></div>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid #ffffff1a}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:68px;padding-inline:max(5vw,16px)}
+nav .logo{font:800 19px "Plus Jakarta Sans",sans-serif;text-decoration:none;margin-right:auto;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav .logo span{color:var(--acc)}
+nav .links{display:flex;gap:2px}
+nav .links a{text-decoration:none;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:8px;color:var(--on-deep);font-size:15px}
+nav .links a:hover{background:#ffffff14;color:#fff}
+@media(max-width:1100px){nav .links{display:none}}
+nav .btn{background:var(--acc);color:#1b1830;min-height:44px;padding:0 18px;font-size:15px}
+nav .btn.ghost{background:transparent;color:#fff;border-color:#ffffff59}
+nav .btn.ghost:hover{background:#ffffff14}
+@media(max-width:480px){nav .btn.ghost{display:none}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Kather<span>.</span>design</a>
+    <div class="links">
+      <a href="#work">Case studies</a><a href="#projects">All projects</a><a href="#experience">Experience</a><a href="#ai">AI workflow</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn ghost" href="#resume" data-resume>Resume</a><a class="btn" href="#contact">Hire me</a>
+  </div>
+</nav>
+
+<main id="main">
+<style>
+#top{background:var(--deep);color:#fff;padding-top:clamp(36px,6vw,84px);padding-bottom:0;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero .txt{padding-bottom:clamp(36px,6vw,84px)}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.me img{width:60px;height:60px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:3px solid var(--acc)}
+.me div{font-size:15px;color:var(--on-deep);line-height:1.4}
+.me b{display:block;color:#fff;font-size:16.5px}
+.aitag{display:block;color:var(--acc);font-weight:600;font-size:14.5px}
+.avail{display:inline-flex;align-items:center;gap:8px;color:#c6f1d4}
+.avail::before{content:"";width:9px;height:9px;border-radius:50%;background:#3ddc84;animation:pulse 2.2s infinite}
+.hero .txt>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .txt>:nth-child(2){animation-delay:.08s}.hero .txt>:nth-child(3){animation-delay:.16s}.hero .txt>:nth-child(4){animation-delay:.24s}.hero .txt>:nth-child(5){animation-delay:.32s}
+.stack figure,.stack .chip{animation:rise .9s cubic-bezier(.2,.7,.2,1) both,float 7s ease-in-out infinite}
+.stack .b{animation-delay:.15s,1s}.stack .c{animation-delay:.3s,2s}.stack .chip{animation-delay:.5s,3s}
+.stack .layer{position:absolute;inset:0;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#top h1 .rot{display:inline-block;color:var(--acc)}
+#top h1{font-size:clamp(38px,5.6vw,66px);margin-bottom:22px;line-height:1.04}
+#top h1 em{font-style:normal;color:var(--acc)}
+#top p{color:var(--on-deep);max-width:54ch;font-size:18px;margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .p{background:var(--acc);color:#1b1830}
+.cta .s{border-color:#ffffff59;color:#fff}
+.cta .s:hover{background:#ffffff14}
+.creds{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;padding-top:24px;border-top:1px solid #ffffff1f;font-size:15px;color:var(--on-deep)}
+.creds .ai b{color:var(--acc)}
+.creds b{color:#fff;font:700 22px "Plus Jakarta Sans",sans-serif;display:block}
+.stack{position:relative;height:clamp(380px,44vw,580px);margin-bottom:clamp(36px,6vw,84px)}
+.stack figure{position:absolute;margin:0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 24px 60px #0007;border:1px solid #ffffff22}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack .a{width:72%;aspect-ratio:800/626;right:0;bottom:0;z-index:3}
+.stack .b{width:58%;aspect-ratio:800/626;left:0;top:6%;z-index:2;transform:rotate(-4deg)}
+.stack .c{width:46%;aspect-ratio:800/626;right:4%;top:0;z-index:1;transform:rotate(5deg);opacity:.9}
+.stack .chip{position:absolute;z-index:4;left:6%;bottom:12%;background:#fff;color:#1b1830;border-radius:16px;padding:14px 18px;box-shadow:0 14px 40px #0006}
+.stack .chip b{display:block;font:800 26px "Plus Jakarta Sans",sans-serif;color:#b93a14}
+.stack .chip span{font-size:14px;color:#555069}
+@media(max-width:900px){.stack{height:clamp(300px,70vw,460px)}}
+</style>
+<header id="top" class="band">
+  <div class="wrap hero">
+    <div class="txt">
+      <div class="me">
+        <img src="img/me.jpg" width="60" height="60" alt="Portrait of Mohammed Kather Basha">
+        <div><b>Mohammed Kather Basha</b><span class="avail">Open to Senior / Lead roles · Bangalore</span><span class="aitag">✦ AI-assisted product designer</span></div>
+      </div>
+      <h1>Senior Product Designer making complex healthcare &amp; SaaS work <em>feel simple.</em></h1>
+      <p>8+ years designing enterprise web and mobile products for clinicians, caregivers and operations teams, from discovery and research to accessible, scalable design systems.</p>
+      <div class="cta">
+        <a class="btn p" href="#work">View case studies</a>
+        <a class="btn s" href="#resume" data-resume>View &amp; download resume</a>
+        <a class="btn s" href="https://www.behance.net/Mohammedkather" target="_blank" rel="noopener">Behance ↗</a>
+      </div>
+      <div class="creds">
+        <div><b>8+ yrs</b>Product &amp; UX design</div>
+        <div><b>12</b>Published projects</div>
+        <div><b>WCAG 2.2</b>Accessibility focus</div>
+        <div><b>Google</b>UX certified</div>
+        <div class="ai"><b>AI-first</b>Figma Make · Figma AI</div>
+      </div>
+    </div>
+    <div class="stack" id="stack">
+      <div class="layer" data-d="10"><figure class="c"><img src="img/kather-newcover-06.jpg" width="808" height="632" alt="KanTime Task Management Portal cover"></figure></div>
+      <div class="layer" data-d="18"><figure class="b"><img src="img/kather-newcover-02.jpg" width="808" height="632" alt="HealthNest Home Care Solutions cover"></figure></div>
+      <div class="layer" data-d="28"><figure class="a"><img src="img/kather-newcover-01.jpg" width="808" height="632" alt="KT Mobile App case study cover"></figure></div>
+      <div class="layer" data-d="40"><div class="chip"><b>+25%</b><span>task completion, KanTime Mobile</span></div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.impact{background:var(--deep2);color:#fff;padding-block:32px}
+.impact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px 36px}
+.impact b{display:block;font:800 clamp(32px,3.8vw,44px)/1.05 "Plus Jakarta Sans",sans-serif;color:var(--acc)}
+.impact span{font-size:15px;color:var(--on-deep)}
+</style>
+<section class="band impact" aria-label="Impact in numbers">
+  <div class="wrap" id="impactRow"></div>
+</section>
+
+<style>
+.marq{background:var(--deep);color:#fff;overflow:hidden;padding-block:18px;border-top:1px solid #ffffff14}
+.marq .track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+.marq span{display:inline-flex;align-items:center;gap:14px;padding-inline:14px;font:600 18px "Plus Jakarta Sans",sans-serif;color:var(--on-deep);white-space:nowrap}
+.marq span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+</style>
+<div class="marq" aria-label="Tools I use"><div class="track" id="marq"></div></div>
+
+<style>
+#work .cs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px clamp(24px,4vw,56px);align-items:center;padding-block:clamp(32px,4vw,56px);border-top:1px solid var(--line)}
+#work .cs:first-of-type{border-top:0;padding-top:8px}
+#work .cs:nth-of-type(even) .shot{order:2}
+@media(max-width:900px){#work .cs{grid-template-columns:minmax(0,1fr)}#work .cs:nth-of-type(even) .shot{order:0}}
+.shot{display:block;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 50px light-dark(#2a1f5a1f,#0008);transition:transform .25s}
+.shot:hover{transform:translateY(-4px)}
+.shot img{width:100%;height:auto;aspect-ratio:800/626;object-fit:cover}
+.cs .k{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.cs .k span{font-size:13.5px;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--ink);font-weight:500}
+.cs h3{font-size:clamp(26px,3vw,34px);margin-bottom:12px}
+.cs p{margin:0 0 18px;color:var(--mute)}
+.cs dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 24px;margin:0 0 20px}
+@media(max-width:520px){.cs dl{grid-template-columns:minmax(0,1fr)}}
+.cs dt{font-weight:600;font-size:14.5px;margin-bottom:4px}
+.cs dd{margin:0;font-size:15px;color:var(--mute)}
+.cs dd ul{margin:0;padding-left:18px}
+.res{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.res div{flex:1 1 110px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.res b{display:block;font:800 26px "Plus Jakarta Sans",sans-serif;color:var(--acc-ink)}
+.res span{font-size:13.5px;color:var(--mute)}
+a.go{color:var(--acc-ink);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+a.go:hover{text-decoration:underline}
+.shot{position:relative;background:var(--soft)}
+.shot img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.04)}
+.gal{grid-column:1/-1;order:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gal button{all:unset;cursor:zoom-in;display:block;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.gal button:hover{transform:translateY(-4px);box-shadow:0 14px 34px light-dark(#2a1f5a22,#0008)}
+.gal button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.gal span{display:block;padding:10px 12px;font-size:14px;font-weight:500}
+dialog#lb{border:0;padding:0;border-radius:20px;max-width:min(1100px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 30px 80px #000a}
+dialog#lb::backdrop{background:#0d0b1dcc;backdrop-filter:blur(4px)}
+dialog#lb[open]{animation:rise .35s cubic-bezier(.2,.7,.2,1)}
+#lb figure{margin:0}
+#lb img{width:100%;max-height:74vh;object-fit:contain;background:#fff}
+#lb .bar{display:flex;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}
+#lb .bar p{margin:0 auto 0 6px;font-weight:600}
+#lb .bar button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px Inter,sans-serif;cursor:pointer;padding:0 14px}
+</style>
+<section id="work" class="band">
+  <div class="wrap">
+    <h2>Selected case studies</h2>
+    <p class="lead">Three projects that show how I work: understand the people and the constraints, design the system, then measure what changed.</p>
+    <div id="cases"></div>
+  </div>
+</section>
+
+<style>
+dialog#rv{border:0;padding:0;border-radius:20px;width:min(860px,96vw);max-height:92vh;background:var(--card);color:var(--ink);box-shadow:0 30px 80px #000a;overflow:hidden}
+dialog#rv[open]{display:flex;flex-direction:column;animation:rise .35s cubic-bezier(.2,.7,.2,1)}
+dialog#rv::backdrop{background:#0d0b1dcc;backdrop-filter:blur(4px)}
+.rvh{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.rvh h3{font-size:18px;margin-right:auto}
+.rvh button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.rvh #rvDl{background:var(--acc);border-color:var(--acc);color:#1b1830}
+.rvh #rvDl[disabled]{opacity:.6;cursor:progress}
+#rvMsg{flex-basis:100%;margin:0;font-size:14.5px;color:var(--mute)}
+#rvMsg:empty{display:none}
+.rvp{overflow-y:auto;padding:16px;background:light-dark(#eee9e0,#0f0d20);display:grid;gap:14px}
+.rvp img{width:100%;max-width:720px;margin-inline:auto;border-radius:6px;box-shadow:0 6px 20px #0003;background:#fff}
+</style>
+<dialog id="rv" aria-labelledby="rvT">
+  <div class="rvh">
+    <h3 id="rvT">Resume · Mohammed Kather Basha</h3>
+    <button type="button" id="rvDl">Download PDF</button>
+    <button type="button" id="rvClose">Close</button>
+    <p id="rvMsg" role="status"></p>
+  </div>
+  <div class="rvp">
+    <img src="img/resume-1.jpg" width="910" height="1536" alt="Resume page 1: profile, summary, skills and AI workflow" loading="lazy">
+    <img src="img/resume-2.jpg" width="910" height="1536" alt="Resume page 2: tools and work experience at Grasko Solutions" loading="lazy">
+    <img src="img/resume-3.jpg" width="910" height="1536" alt="Resume page 3: KanTime Mobile project and earlier roles" loading="lazy">
+    <img src="img/resume-4.jpg" width="910" height="1536" alt="Resume page 4: earlier experience and achievements" loading="lazy">
+    <img src="img/resume-5.jpg" width="910" height="1536" alt="Resume page 5: education and certification" loading="lazy">
+  </div>
+</dialog>
+<dialog id="lb" aria-label="Project image viewer">
+  <figure><img id="lbImg" src="" alt=""></figure>
+  <div class="bar"><p id="lbCap"></p><button type="button" id="lbPrev" aria-label="Previous image">←</button><button type="button" id="lbNext" aria-label="Next image">→</button><button type="button" id="lbClose">Close</button></div>
+</dialog>
+
+<style>
+#projects{background:var(--card);border-block:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:24px}
+.pc{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,opacity .3s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 22px 50px light-dark(#2a1f5a22,#0008)}
+.cov{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--cv);padding:16% 9% 0}
+.cov::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:#ffffff40;right:-18%;top:-30%}
+.cov::after{content:"";position:absolute;width:40%;aspect-ratio:1;border-radius:50%;border:2px solid #ffffff59;left:-10%;bottom:-14%}
+.win{position:relative;z-index:1;background:#fff;border-radius:12px 12px 0 0;box-shadow:0 18px 40px #1b183033;transform:rotate(-2.5deg) translateY(6px);transition:transform .5s cubic-bezier(.2,.7,.2,1);overflow:hidden}
+.win::before{content:"";display:block;height:20px;background:radial-gradient(circle at 12px 10px,#ff6159 3.5px,transparent 4px),radial-gradient(circle at 24px 10px,#ffbd2e 3.5px,transparent 4px),radial-gradient(circle at 36px 10px,#28c941 3.5px,transparent 4px) #f3f1f7}
+.pc:hover .win{transform:rotate(0) translateY(-4px) scale(1.03)}
+.win img{width:100%;aspect-ratio:800/626;object-fit:cover;object-position:top}
+.cov em{position:absolute;z-index:2;top:14px;left:16px;font:600 13px Inter,sans-serif;font-style:normal;background:#ffffffe6;color:#1b1830;padding:5px 11px;border-radius:999px}
+.cov b{position:absolute;z-index:2;top:12px;right:16px;font:800 22px "Plus Jakarta Sans",sans-serif;color:#1b1830;opacity:.55}
+.pc>div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc i span{display:inline-block;transition:transform .25s}
+.pc:hover i span{transform:translate(3px,-3px)}
+.pc small{font-size:13.5px;color:var(--mute)}
+.pc h3{font-size:19px}
+.pc p{margin:0;font-size:15px;color:var(--mute)}
+.pc i{font-style:normal;margin-top:auto;padding-top:8px;color:var(--acc-ink);font-weight:600;font-size:15px}
+.pc[hidden]{display:none}
+.count{font-size:15px;color:var(--mute);margin:-12px 0 20px}
+</style>
+<section id="projects" class="band">
+  <div class="wrap">
+    <h2>All projects</h2>
+    <p class="lead">All 12 projects from my Behance, across healthcare, enterprise SaaS and consumer apps. Each card opens the full project.</p>
+    <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+#ai{background:var(--deep);color:#fff}
+#ai .lead{color:var(--on-deep)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.flow div{background:#ffffff0f;border:1px solid #ffffff24;border-radius:16px;padding:20px}
+.flow b{display:block;color:var(--acc);font:700 18px "Plus Jakarta Sans",sans-serif;margin-bottom:6px}
+.flow span{color:var(--on-deep);font-size:15px}
+.aih{font-size:22px;margin:40px 0 16px}
+.aiskills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.aiskills div{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:#ffffff0a;border:1px solid #ffffff1f;font-weight:500}
+.aiskills div::before{content:"✦";color:var(--acc);font-size:18px}
+#ai h2 em{font-style:normal;color:var(--acc)}
+.aitools{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.aitools span{font-size:14.5px;padding:6px 12px;border-radius:999px;background:#ffffff14;color:#fff}
+.aitools span.hot{background:var(--acc);color:#1b1830;font-weight:600}
+</style>
+<section id="ai" class="band">
+  <div class="wrap">
+    <h2>AI-assisted design, <em>human judgement.</em></h2>
+    <p class="lead">I use AI, including Figma AI and Figma Make, to research, explore and prototype faster, then validate everything with real users and accessibility checks.</p>
+    <div class="flow" id="aiflow"></div>
+    <h3 class="aih">AI skill set</h3>
+    <div class="aiskills" id="aiskills"></div>
+    <div class="aitools" id="aitools"></div>
+  </div>
+</section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--card)}
+.how div{padding:26px 24px;border-right:1px solid var(--line)}
+.how div:last-child{border-right:0}
+@media(max-width:700px){.how div{border-right:0;border-bottom:1px solid var(--line)}}
+.how b{display:block;font:700 19px "Plus Jakarta Sans",sans-serif;margin-bottom:8px}
+.how span{font-size:15px;color:var(--mute)}
+.how em{font-style:normal;display:block;font-size:13.5px;color:var(--acc-ink);font-weight:600;margin-bottom:10px}
+</style>
+<section id="process" class="band">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="lead">A research-led process I've run on every project above, sped up with AI at each step but never handing over the judgement.</p>
+    <div class="how" id="how"></div>
+  </div>
+</section>
+
+<style>
+#experience{background:var(--card);border-block:1px solid var(--line)}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 36px;padding:30px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:4px}
+@media(max-width:720px){.job{grid-template-columns:minmax(0,1fr)}}
+.job .when{color:var(--mute);font-size:15px}
+.job .when b{display:block;color:var(--ink);font-size:16.5px;font-weight:600}
+.job h3{font-size:22px;margin-bottom:2px}
+.job .co{color:var(--acc-ink);font-weight:600;margin-bottom:12px}
+.job ul{margin:0;padding-left:20px;display:grid;gap:6px}
+</style>
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">From junior designer on B2B web apps to leading end-to-end product design for healthcare and SaaS.</p>
+    <div id="jobs"></div>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.sk>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.sk h3{font-size:18px;margin-bottom:14px}
+.sk>div:first-child{grid-column:1/-1;background:var(--deep);border-color:var(--deep);color:#fff}
+.sk>div:first-child h3::before{content:"✦ ";color:var(--acc)}
+.sk>div:first-child .chips span{background:#ffffff14;border-color:#ffffff2a;color:#fff}
+.sk>div:first-child .chips span.hot{background:var(--acc);border-color:var(--acc);color:#1b1830}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+.chips span.hot{background:var(--deep);border-color:var(--deep);color:#fff}
+</style>
+<section id="skills" class="band">
+  <div class="wrap">
+    <h2>Skills &amp; tools</h2>
+    <p class="lead">Figma-first, with the research, accessibility and front-end knowledge (HTML, CSS, Bootstrap, JavaScript) to hand off cleanly and speak engineering's language.</p>
+    <div class="sk" id="skillgrid"></div>
+  </div>
+</section>
+
+
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.edu>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.edu p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.edu h3{font-size:18px}
+.leadrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px 32px;margin-top:32px}
+.leadrow div{padding:14px 0;border-top:2px solid var(--acc);font-weight:500}
+</style>
+<section id="education" class="band">
+  <div class="wrap">
+    <h2>Education &amp; leadership</h2>
+    <p class="lead">Google-certified in UX, with hands-on experience mentoring designers and setting team standards.</p>
+    <div class="edu">
+      <div><h3>Google UX Design Certificate</h3><p>Issued by Google. Foundational and advanced UX design techniques.</p></div>
+      <div><h3>B.Com (General)</h3><p>QMC College for Men, University of Madras · 2012–2015</p></div>
+      <div><h3>Languages</h3><p>English, Tamil, Hindi, Telugu</p></div>
+    </div>
+    <div class="leadrow" id="leadership"></div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--acc);color:#1b1830}
+#contact h2{font-size:clamp(34px,5vw,60px);max-width:16ch}
+#contact .lead{color:#3a1a0d}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.ct>a,.ct>div{display:block;background:#fff;color:#1b1830;border-radius:18px;padding:20px 22px;text-decoration:none}
+.ct>a:hover{box-shadow:0 10px 30px #0002}
+.ct small{display:block;font-size:13.5px;color:#555069;margin-bottom:2px}
+.ct b{font-size:17px;overflow-wrap:anywhere}
+.ct button{margin-top:10px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #d9cfc0;background:#faf6ef;color:#1b1830;font:500 15px Inter,sans-serif;cursor:pointer}
+#contact :focus-visible{outline-color:#1b1830}
+</style>
+<section id="contact" class="band">
+  <div class="wrap">
+    <h2>Let's build products people trust.</h2>
+    <p class="lead">Open to Senior Product Designer and Lead UI/UX roles in healthcare, SaaS and enterprise. Based in Bangalore, open to hybrid and remote.</p>
+    <div class="ct">
+      <div><small>Email</small><b id="em">kathernur@gmail.com</b><br><button type="button" id="copy">Copy email</button></div>
+      <div><small>Phone</small><b>+91 82489 60172</b></div>
+      <a href="#resume" data-resume><small>Resume (PDF, 5 pages)</small><b>View &amp; download resume</b></a>
+      <a href="https://www.linkedin.com/in/Mohammedkatherbasha" target="_blank" rel="noopener"><small>LinkedIn</small><b>/Mohammedkatherbasha ↗</b></a>
+      <a href="https://www.behance.net/Mohammedkather" target="_blank" rel="noopener"><small>Behance</small><b>/Mohammedkather ↗</b></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--deep);color:var(--on-deep);font-size:14px;padding:26px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer><div class="wrap"><span>© 2026 Mohammed Kather Basha · Senior Product Designer · Bangalore</span><span>Designed with WCAG 2.2 AA in mind: keyboard-friendly, visible focus, 44px targets, reduced motion</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const NEW=[1,2,3,6];
+const IMG=n=>NEW.includes(n)?`img/kather-newcover-0${n}.jpg`:`img/kather-cover-${String(n).padStart(2,'0')}.jpg`;
+
+$('impactRow').innerHTML=[["+25%","Task completion rate, KanTime Mobile"],["−20%","User errors, KanTime Mobile"],["−40%","Dev time from a cross-platform design system"],["+30%","Customer satisfaction from redesigned UIs"]].map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
+
+const cases=[
+ {img:1,gal:[["kantime-1","Persona & user needs"],["kantime-2","Design system: icons, buttons, alerts"],["kantime-3","Hi-fi: My Visits & check-in"],["kantime-4","Usability testing: before → after"]],alt:"KanTime Mobile app screens showing today's visits and quick launch",tags:["Mobile · iOS & Android","Home healthcare","Offline-first"],
+  t:"KanTime Mobile: clinical visits that work without internet",
+  d:"Clinicians and caregivers needed to manage schedules, patient visits and documentation in homes with weak or no connectivity, often under time pressure.",
+  role:"Senior UI/UX Designer · research to design system",
+  did:["Stakeholder and user interviews, contextual inquiry","Personas, journey maps, wireframes, prototypes","Design-system components for reuse"],
+  solved:["Offline workflows with no data loss","One-tap check-in/out with geo-fencing feedback","Offline notes, mileage and signature capture"],
+  res:[["+25%","Task completion"],["−20%","User errors"],["+15%","Feature adoption"]],
+  u:"https://www.behance.net/gallery/253456279/KanTime-Mobile-App"},
+ {img:2,gal:[["healthnest-1","Problem & role-based personalisation"],["healthnest-2","Buttons, icons & role login"],["healthnest-3","Inbox & messaging"],["healthnest-4","Patient record"]],alt:"HealthNest home care solutions cover with caregiver and patient",tags:["SaaS web app","Home healthcare","Role-based UX"],
+  t:"HealthNest: one platform for home health teams",
+  d:"Home care teams juggled scattered communication, non-centralised patient records and poor schedule visibility, leading to miscommunication, delayed reporting and admin overload.",
+  role:"Co-designed with Ajesh Mohanan",
+  did:["Problem framing and user research","Role-based onboarding and dashboards","Reusable component library in Figma"],
+  solved:["Scheduling and managing home visits","Recording vitals, history and visit reports","Messaging across patients, physicians and staff"],
+  res:[],
+  u:"https://www.behance.net/gallery/244819819/Home-Health-Web-Application"},
+ {img:3,gal:[["omc-1","Competitive analysis"],["omc-2","Card sorting → information architecture"],["omc-3","Low-fidelity wireframes"],["omc-4","Hi-fi: doctor profile & booking"]],alt:"Online Medical Consultation app cover with booking and doctor profile screens",tags:["Mobile app","Patient-facing","End-to-end case study"],
+  t:"Online Medical Consultation: care from home",
+  d:"Patients faced long waits, repeat hospital visits for tests and reports, and doctors who were busy or unavailable when results came in.",
+  role:"Product designer · full process",
+  did:["Competitive analysis, primary and secondary research","Personas, empathy and journey maps","IA, card sorting, user flows, testing"],
+  solved:["Online booking with live queue updates","Visit alerts, emergency button, reminders","Medicine delivery and doorstep lab tests"],
+  res:[],
+  u:"https://www.behance.net/gallery/147796447/Online-Medical-Consultation"}
+];
+const list=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+$('cases').innerHTML=cases.map(c=>`<article class="cs"><a class="shot" href="${c.u}" target="_blank" rel="noopener" aria-label="Open ${c.t.split(':')[0]} on Behance"><img src="${IMG(c.img)}" width="800" height="626" alt="${c.alt}" loading="lazy"></a><div><div class="k">${c.tags.map(x=>`<span>${x}</span>`).join('')}</div><h3>${c.t}</h3><p>${c.d}</p><dl><div><dt>What I did</dt><dd>${list(c.did)}</dd></div><div><dt>What we solved</dt><dd>${list(c.solved)}</dd></div></dl>${c.res.length?`<div class="res">${c.res.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('')}</div>`:''}<p style="margin:0 0 6px;font-size:14.5px">${c.role}</p><a class="go" href="${c.u}" target="_blank" rel="noopener">Read the full case study on Behance ↗</a></div><div class="gal">${c.gal.map(([f,cap])=>`<button type="button" data-src="img/${f}.jpg" data-cap="${cap}"><img src="img/${f}.jpg" width="1000" height="750" alt="${cap}" loading="lazy"><span>${cap}</span></button>`).join('')}</div></article>`).join('');
+
+const P=[
+ [1,"KanTime Mobile App","Healthcare · Mobile","Offline-first field app for clinicians: visits, schedules and documentation.",["health","mobile"],"https://www.behance.net/gallery/253456279/KanTime-Mobile-App"],
+ [2,"HealthNest Home Health Web App","Healthcare · SaaS web · 2026","Role-based platform for home visits, records and caregiver coordination.",["health","saas"],"https://www.behance.net/gallery/244819819/Home-Health-Web-Application"],
+ [3,"Online Medical Consultation","Healthcare · Mobile · 2022","Book doctors from home with live queue updates and doorstep services.",["health","mobile"],"https://www.behance.net/gallery/147796447/Online-Medical-Consultation"],
+ [4,"Schedule Appointment","Healthcare · Mobile","Map-based appointment scheduling with location pins and visit lists.",["health","mobile"],"https://www.behance.net/gallery/157708629/Schedule-Appointment"],
+ [11,"KanTime Project Center Dashboard","Enterprise SaaS · Web · 2020","Case and ticket dashboard surfacing critical, overdue and unassigned work.",["saas","health"],"https://www.behance.net/gallery/104091299/Medical-Dashboard"],
+ [6,"Task Management Portal","Enterprise SaaS · Web · 2022","Internal portal for live cases, tickets and releases, with a full UI style guide.",["saas"],"https://www.behance.net/gallery/145783963/Task-Management-Portal"],
+ [7,"Medical Dashboard","Healthcare · Web","Secure sign-in and dashboard experience for a healthcare product.",["health","saas"],"https://www.behance.net/gallery/102988223/Medical-Dashboard"],
+ [5,"KanTime Mobile App (v1)","Healthcare · Mobile","Earlier KanTime mobile screens, including login, voice notes and quick actions.",["health","mobile"],"https://www.behance.net/gallery/127451581/Kantime-Mobile-App"],
+ [9,"Quick Money","Fintech · Mobile · 3-week case study","Money transfer app with personas, user flows and full UI design.",["consumer","mobile"],"https://www.behance.net/gallery/139611893/Quick-Money-UIUX-Case-Study"],
+ [8,"Local Store Grocery App","E-commerce · Mobile · UX case study","Online grocery ordering with doorstep delivery and simple checkout.",["consumer","mobile"],"https://www.behance.net/gallery/158121395/grocery-app-ux-case-study"],
+ [10,"Job Portal","Recruitment · Web","Job search with filters, trending categories and employer posting.",["consumer","saas"],"https://www.behance.net/gallery/184579701/Job-portal"],
+ [12,"Online Food Delivery App","Food · Mobile","Browse dishes by cuisine and add to cart in a couple of taps.",["consumer","mobile"],"https://www.behance.net/gallery/129372695/online-food-delivery-app"]
+];
+const CV={health:'light-dark(#dcd6ff,#3a3270)',saas:'light-dark(#cdeef0,#1f4a55)',consumer:'light-dark(#ffd9c7,#5a3326)'};
+const CL={health:'Healthcare',saas:'SaaS',consumer:'Consumer'};
+$('grid').innerHTML=P.map(([n,t,k,d,c,u],i)=>`<a class="pc" href="${u}" target="_blank" rel="noopener" data-c="${c.join(' ')}"><div class="cov" style="--cv:${CV[c[0]]}"><em>${CL[c[0]]}${c.includes('mobile')?' · Mobile':''}</em><b>${String(i+1).padStart(2,'0')}</b><div class="win"><img src="${IMG(n)}" width="800" height="626" alt="${t} cover" loading="lazy"></div></div><div><small>${k}</small><h3>${t}</h3><p>${d}</p><i>View on Behance <span>↗</span></i></div></a>`).join('');
+const F=[["all","All"],["health","Healthcare"],["saas","SaaS & enterprise"],["mobile","Mobile"],["consumer","Consumer"]];
+$('filters').innerHTML=F.map(([v,l],i)=>`<button type="button" data-f="${v}" aria-pressed="${i==0}">${l}</button>`).join('');
+const apply=f=>{let n=0;document.querySelectorAll('.pc').forEach(e=>{const on=f=='all'||e.dataset.c.split(' ').includes(f);e.hidden=!on;if(on)n++});$('count').textContent=`Showing ${n} of ${P.length} projects`;document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==f))};
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b)apply(b.dataset.f)});
+apply('all');
+
+$('how').innerHTML=[["Discover","Stakeholder interviews, contextual inquiry, competitive analysis"],["Define","Personas, journey maps, problem framing, success metrics"],["Design","IA, user flows, wireframes, prototypes, design-system components"],["Validate","Usability testing with Maze and Hotjar, WCAG 2.2 reviews with Stark"],["Deliver","Dev-ready specs, Jira handoff, QA reviews in Agile sprints"]].map(([h,t])=>`<div><b>${h}</b><span>${t}</span></div>`).join('');
+
+const jobs=[
+ ["Jan 2020","Nov 2026","Senior UI/UX Designer","Grasko Solutions",["Led end-to-end UX and product design for healthcare and SaaS web and mobile apps, including KanTime Mobile.","Defined UX strategy through research, stakeholder interviews, usability testing and competitive analysis.","Built and maintained design systems for consistency and faster development.","Worked with Product, Engineering and QA in Agile/Scrum, and mentored junior designers."]],
+ ["Feb 2018","Dec 2019","Senior UI/UX Designer","Business Fuel LLP",["Designed responsive UI for digital fuel management platforms used by enterprise customers.","Improved mobile UX and delivered UI enhancements aligned with business goals.","Partnered with developers for pixel-perfect, consistent builds."]],
+ ["May 2017","Nov 2017","Junior UI/UX Designer","Digital Prapti",["Designed UX-focused landing pages and web apps for digital campaigns.","Ran accessibility audits, usability reviews and user journey mapping.","Facilitated UX workshops to set usability standards."]],
+ ["Jul 2015","Nov 2016","Junior UI/UX Designer","Tecnovaters Software Solutions",["Created UI designs, wireframes and UI kits for B2B web applications.","Supported prototypes, specs and design-system maintenance."]]
+];
+$('jobs').innerHTML=jobs.map(([a,b,r,c,l])=>`<article class="job"><div class="when"><b>${a} – ${b}</b></div><div><h3>${r}</h3><div class="co">${c}</div>${list(l)}</div></article>`).join('');
+
+const skills=[
+ ["AI-assisted design",["Figma Make","Figma AI","Uizard","Galileo AI","Google Stitch","UX Pilot AI","ChatGPT","Claude","Midjourney","Adobe Firefly"]],
+ ["Product & UX",["Product Design","UX Strategy","Product Discovery","UX Research","Interaction Design","Information Architecture","User Flows","Usability Testing","Design Thinking"]],
+ ["Domains & platforms",["Healthcare UX","SaaS Product Design","Enterprise UX","Mobile App Design","Responsive Web","Data Visualization"]],
+ ["Systems & quality",["Design Systems","Accessibility (WCAG 2.2)","Design-to-dev Handoff","Motion Design","Agile & Scrum"]],
+ ["Design tools",["Figma","Figma Make","FigJam","Adobe XD","Sketch","Framer","ProtoPie","Axure RP","UXPin","Balsamiq","InVision","Zeplin","Photoshop","Illustrator","Miro"]],
+ ["Research & testing",["Hotjar","Maze","UsabilityHub","Stark","Jira","Confluence","Notion"]],
+ ["Front-end",["HTML5","CSS3","Bootstrap","JavaScript"]]
+];
+const hot=new Set(["Figma","Figma Make","Figma AI","Design Systems","Accessibility (WCAG 2.2)","Healthcare UX","UX Research"]);
+$('skillgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><div class="chips">${l.map(s=>`<span${hot.has(s)?' class="hot"':''}>${s}</span>`).join('')}</div></div>`).join('');
+
+$('aiflow').innerHTML=[["Research","AI-assisted UX research, persona creation and research synthesis"],["Ideate","AI-powered solution mapping and user flows"],["Prototype","Figma Make and Figma AI to turn ideas into working prototypes fast"],["Validate","AI usability analysis and WCAG 2.2 accessibility review"],["Hand off","AI-to-HTML/CSS/JS support for smoother developer handoff"]].map(([h,t])=>`<div><b>${h}</b><span>${t}</span></div>`).join('');
+$('aitools').innerHTML=["Figma Make","Figma AI","Uizard","Galileo AI","Google Stitch","UX Pilot AI","ChatGPT","Claude","Midjourney","Adobe Firefly"].map((s,i)=>`<span${i<2?' class="hot"':''}>${s}</span>`).join('');
+
+$('aiskills').innerHTML=['AI-assisted UX research','AI-powered solution mapping','AI-assisted persona creation','AI-assisted wireframing','AI-based graphical representation','AI-assisted design system creation','AI accessibility review (WCAG 2.2)','AI-powered usability analysis','AI-to-HTML/CSS/JS workflow','AI-assisted design-to-dev handoff'].map(s=>`<div>${s}</div>`).join('');
+$('leadership').innerHTML=["Mentored junior designers","Led UX workshops","Facilitated design reviews","Established design standards"].map(l=>`<div>${l}</div>`).join('');
+
+
+$('marq').innerHTML=(()=>{const t=["Figma","Figma Make","FigJam","Design Systems","WCAG 2.2","UX Research","Prototyping","ProtoPie","Framer","Maze","Hotjar","Stark","Jira","Healthcare UX","Enterprise SaaS"].map(s=>`<span>${s}</span>`).join('');return t+`<span aria-hidden="true" style="display:contents">${t}</span>`})();
+
+const lb=$('lb'),items=[...document.querySelectorAll('.gal button')];let cur=0;
+const show=k=>{cur=(k+items.length)%items.length;const b=items[cur];$('lbImg').src=b.dataset.src;$('lbImg').alt=b.dataset.cap;$('lbCap').textContent=b.dataset.cap};
+items.forEach((b,k)=>b.addEventListener('click',()=>{show(k);lb.showModal()}));
+$('lbPrev').addEventListener('click',()=>show(cur-1));$('lbNext').addEventListener('click',()=>show(cur+1));$('lbClose').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1)});
+
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bar=$('bar');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.transform=`scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight||1)})`},{passive:true});
+if(!still){
+ const st=$('stack'),L=[...st.querySelectorAll('.layer')];
+ $('top').addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;L.forEach(l=>l.style.transform=`translate(${x*l.dataset.d}px,${y*l.dataset.d}px)`)});
+ $('top').addEventListener('pointerleave',()=>L.forEach(l=>l.style.transform=''));
+ const nums=[...document.querySelectorAll('.impact b')];
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const el=en.target,txt=el.textContent,m=txt.match(/\d+/);if(!m)return;const end=+m[0],t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1100),v=Math.round(end*(1-(1-k)**3));el.textContent=txt.replace(m[0],v);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+ nums.forEach(n=>io.observe(n));
+}
+
+
+const rv=$('rv'),rvMsg=$('rvMsg'),rvDl=$('rvDl');let dl=null,pdf=null;
+(async()=>{try{dl=await window.claude?.use?.("downloads")}catch(e){dl=null}})();
+const getPdf=async()=>{if(pdf)return pdf;try{const r=await fetch('Mohammed_Kather_Basha_Resume.pdf');if(r.ok)pdf=await r.blob()}catch(e){}return pdf};
+document.querySelectorAll('[data-resume]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();rvMsg.textContent='';rv.showModal();getPdf()}));
+$('rvClose').addEventListener('click',()=>rv.close());
+rv.addEventListener('click',e=>{if(e.target===rv)rv.close()});
+rvDl.addEventListener('click',async()=>{
+ rvMsg.textContent='';
+ if(!dl){const a=document.createElement('a');a.href='Mohammed_Kather_Basha_Resume.pdf';a.download='Mohammed_Kather_Basha_Resume.pdf';document.body.appendChild(a);a.click();a.remove();rvMsg.textContent='Resume downloaded.';return}
+ const b=pdf||await getPdf();
+ if(!b){rvMsg.textContent='The PDF can\'t be saved from this view. You can read the full resume below, or email kathernur@gmail.com and I\'ll send it right away.';return}
+ rvDl.disabled=true;
+ try{await dl.save({filename:'Mohammed_Kather_Basha_Resume.pdf',data:b});rvMsg.textContent='Resume saved.'}
+ catch(err){const c=err&&err.code;rvMsg.textContent=c==='declined'?'Download cancelled.':c==='rate_limited'?'A save is already open. Try again in a moment.':c==='host_unavailable'?'This app can\'t save files. Open the page in a browser to download.':'The PDF can\'t be saved from this view. Email kathernur@gmail.com for a copy.'}
+ finally{rvDl.disabled=false}
+});
+
+const btn=$('copy');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('em').textContent);btn.textContent='Copied ✓'}catch(e){btn.textContent='Select and copy above'}setTimeout(()=>btn.textContent='Copy email',2000)});
+}
+</script>
+</body>
+</html>
